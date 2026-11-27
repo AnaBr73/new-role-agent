@@ -1,0 +1,7 @@
+tools/.cache/
+__pycache__/
+.claude/settings.local.json
+# Run results contain real people's public profile data: send them directly, don't publish them
+output/*
+!output/.gitkeep
+examples/
